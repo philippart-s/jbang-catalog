@@ -1,0 +1,8 @@
+{
+  "aliases": {
+    "llm-size": {
+      "script-ref": "llm-size/llm-size.java",
+      "description": "Mémoire d'un LLM : poids + cache KV + marge, depuis sa fiche Hugging Face"
+    }
+  }
+}

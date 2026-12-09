@@ -1,0 +1,11 @@
+{
+  "meta-llama/Llama-3.1-8B-Instruct": {"params": 8030261248, "layers": 32, "kv_layers": 32, "kv_heads": 8, "head_dim": 128, "mla": 0, "active": 0},
+  "meta-llama/Llama-3.1-70B-Instruct": {"params": 70553706496, "layers": 80, "kv_layers": 80, "kv_heads": 8, "head_dim": 128, "mla": 0, "active": 0},
+  "mistralai/Mistral-Small-3.2-24B-Instruct-2506": {"params": 24011361280, "layers": 40, "kv_layers": 40, "kv_heads": 8, "head_dim": 128, "mla": 0, "active": 0},
+  "Qwen/Qwen3-4B": {"params": 4022468096, "layers": 36, "kv_layers": 36, "kv_heads": 8, "head_dim": 128, "mla": 0, "active": 0},
+  "Qwen/Qwen3-32B": {"params": 32762123264, "layers": 64, "kv_layers": 64, "kv_heads": 8, "head_dim": 128, "mla": 0, "active": 0},
+  "Qwen/Qwen3-30B-A3B": {"params": 30532122624, "layers": 48, "kv_layers": 48, "kv_heads": 4, "head_dim": 128, "mla": 0, "active": 3353032704},
+  "deepseek-ai/DeepSeek-V3.1": {"params": 684531386000, "layers": 61, "kv_layers": 61, "kv_heads": 128, "head_dim": 56, "mla": 576, "active": 51057264272},
+  "moonshotai/Kimi-K2-Instruct": {"params": 1026408235864, "layers": 61, "kv_layers": 61, "kv_heads": 64, "head_dim": 112, "mla": 576, "active": 32861504344},
+  "OVHaiLLM/Olala-v1.0-mini-7A1B": {"params": 6773124144, "layers": 36, "kv_layers": 7, "kv_heads": 0, "head_dim": 0, "mla": 128, "active": 1000000000}
+}
